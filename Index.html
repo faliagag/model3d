@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Visor AR de Modelo 3D</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        /* Opcional: Para que el visor ocupe toda la pantalla */
+        body { margin: 0; padding: 0; }
+        model-viewer { width: 100vw; height: 100vh; }
+    </style>
+</head>
+<body>
+
+    <model-viewer
+        src="mi_modelo.glb"
+        alt="Mi modelo para Realidad Aumentada"
+        ar
+        ar-modes="webxr quick-look"
+        camera-controls
+        shadow-intensity="1"
+        autoplay
+    ></model-viewer>
+
+    <script type="module"
+        src="https://ajax.googleapis.com/ajax/libs/model-viewer/1.11.0/model-viewer.min.js">
+    </script>
+</body>
+</html>
